@@ -5,8 +5,98 @@
     <link rel="icon" type="image/svg+xml" href="/javascript.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Aluno Online</title>
-  </head>
-  <body>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+   <style>
+        /* Estilização mínima apenas para organizar o layout sem divs */
+        body {
+            display: flex;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            height: 100vh;
+        }
+        aside {
+            width: 250px;
+            border-right: 1px solid #ccc;
+            padding: 20px;
+        }
+        main {
+            flex-grow: 1;
+            padding: 20px;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 20px;
+        }
+        section {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <aside>
+        <header>
+            <h1>🎓 Aluno Online</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Notas</a></li>
+                <li><a href="#">Faltas</a></li>
+                <li><a href="#">Boletos</a></li>
+                <li><a href="#">Requerimentos</a></li>
+                <li><a href="#">Sair</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main>
+        <header>
+            <h2>Olá, Aluno!</h2>
+            <span>👤</span> </header>
+
+        <article>
+            <h3>Bem-vindo ao portal do aluno</h3>
+
+            <section>
+                <h4>Mural de Avisos</h4>
+                <ul>
+                    <li>Inscrição para o projeto de extensão</li>
+                    <li>Eleição para representante de turma</li>
+                </ul>
+            </section>
+
+            <section>
+                <h4>Calendário Acadêmico</h4>
+                <ul>
+                    <li>23/02 - Início do período letivo 2026-1</li>
+                    <li>25/04 - Prazo final para aplicação da P1</li>
+                    <li>23/06 - Prazo final para aplicação da P2</li>
+                    <li>04/07 - Fim do período letivo 2026-1</li>
+                </ul>
+            </section>
+
+            <section>
+                <h4>Minhas Disciplinas</h4>
+                <ul>
+                    <li>Bancos de Dados I (HMDC253)</li>
+                    <li>Estrutura de Dados (MDC127)</li>
+                    <li>Tecnologias Web (HMDC251)</li>
+                </ul>
+            </section>
+        </article>
+    </main>
+
+</body>
 </html>

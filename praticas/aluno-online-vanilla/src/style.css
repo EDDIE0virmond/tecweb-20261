@@ -1,0 +1,112 @@
+/* 1. Definição de Variáveis */
+:root {
+  --cor-fundo: #e9e9e9;
+  --cor-texto: #303030;
+  --cor-sidebar: #f0f0f0;
+  --cor-card: #ffffff;
+  --gap: 20px;
+  --sidebar-width: 250px;
+}
+
+/* 2. Reset Básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--cor-texto);
+  background-color: var(--cor-fundo);
+  display: flex; /* Flexbox principal para colocar Sidebar e Main lado a lado */
+  min-height: 100vh;
+}
+
+/* 3. Sidebar (Aside) */
+aside {
+  width: var(--sidebar-width);
+  background-color: var(--cor-sidebar);
+  padding: var(--gap);
+  border-right: 1px solid #ddd;
+}
+
+aside header h1 {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+aside nav ul {
+  list-style: none;
+}
+
+aside nav li {
+  margin-bottom: 1rem;
+}
+
+aside nav a {
+  text-decoration: none;
+  color: var(--cor-texto);
+  font-weight: 500;
+}
+
+/* 4. Conteúdo Principal (Main) */
+main {
+  flex: 1; /* Ocupa o restante do espaço */
+  padding: var(--gap);
+}
+
+/* Topbar (Header dentro do Main) */
+main > header {
+  display: flex;
+  justify-content: space-between; /* Saudação na esquerda, Avatar na direita */
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.avatar {
+  font-size: 1.5rem;
+}
+
+/* 5. Cards (Sections) */
+article h3 {
+  margin-bottom: 1.5rem;
+}
+
+section {
+  background-color: var(--cor-card);
+  padding: 1.5rem;
+  margin-bottom: var(--gap);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+section h4 {
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--cor-fundo);
+  padding-bottom: 0.5rem;
+}
+
+section ul {
+  list-style: none;
+  padding-left: 0.5rem;
+}
+
+/* 6. Responsividade (@media) */
+@media (max-width: 748px) {
+  body {
+    flex-direction: column; /* Sidebar em cima, Main embaixo */
+  }
+
+  aside {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+
+  main {
+    padding: 15px;
+  }
+}
